@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Register | Resumatic</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="https://static.wixstatic.com/media/5c0589_e30e6ff390554063b3ccb163b93366aa~mv2.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body class="auth-wrapper">
+    <div class="auth-card card">
+      <h2>Create Account</h2>
+     <form action="/register" method="POST">
+        <input name="name" placeholder="Full Name" required />
+        <input name="email" type="email" placeholder="Email" required />
+        <input
+          name="password"
+          type="password"
+          placeholder="Password"
+          required
+        />
+        <button class="btn">Register</button>
+      </form>
+      <p>Already have an account? <a href="/html/login.html">Login</a></p>
+    </div>
+  </body>
+</html>
